@@ -195,8 +195,8 @@ importers:
         specifier: 0.2.7
         version: 0.2.7(oxfmt@0.79.0)
       '@qlik/oxlint-config':
-        specifier: 0.8.7
-        version: 0.8.7(oxlint-tsgolint@7.0.2009)(oxlint@1.94.0(oxlint-tsgolint@7.0.2009))
+        specifier: 0.8.8
+        version: 0.8.8(oxlint-tsgolint@7.0.2009)(oxlint@1.94.0(oxlint-tsgolint@7.0.2009))
       babel-plugin-istanbul:
         specifier: 8.0.0
         version: 8.0.0(supports-color@8.1.1)
@@ -1461,8 +1461,8 @@ packages:
     peerDependencies:
       oxfmt: '>=0.38.0'
 
-  '@qlik/oxlint-config@0.8.7':
-    resolution: {integrity: sha512-2GXlULkfl4YCkcnObj8GKCfqlyd6HEXSW/71Mu7SNs73MBFJyzIC7z64A6swAWOmK0QgJs4LDCl5nKcTSC8r5g==}
+  '@qlik/oxlint-config@0.8.8':
+    resolution: {integrity: sha512-F3q/hHLmN7g2DqLfFQ9FmWOVLvIPUHQfm1AiU7ttANx8Nyc6XXyjYFe9tzZfhZ3/tvSGcn/ZXw+LQRoWoZ8XtA==}
     peerDependencies:
       oxlint: '>=1.61.0'
       oxlint-tsgolint: '>=0.18.0'
@@ -3975,7 +3975,7 @@ snapshots:
     dependencies:
       oxfmt: 0.79.0
 
-  '@qlik/oxlint-config@0.8.7(oxlint-tsgolint@7.0.2009)(oxlint@1.94.0(oxlint-tsgolint@7.0.2009))':
+  '@qlik/oxlint-config@0.8.8(oxlint-tsgolint@7.0.2009)(oxlint@1.94.0(oxlint-tsgolint@7.0.2009))':
     dependencies:
       oxlint: 1.94.0(oxlint-tsgolint@7.0.2009)
       oxlint-tsgolint: 7.0.2009
