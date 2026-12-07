@@ -192,8 +192,8 @@ importers:
         specifier: 8.1.4
         version: 8.1.4(@babel/core@8.1.4)
       '@qlik/oxfmt-config':
-        specifier: 0.2.7
-        version: 0.2.7(oxfmt@0.80.0)
+        specifier: 0.2.8
+        version: 0.2.8(oxfmt@0.80.0)
       '@qlik/oxlint-config':
         specifier: 0.8.8
         version: 0.8.8(oxlint-tsgolint@7.0.2009)(oxlint@1.95.0(oxlint-tsgolint@7.0.2009))
@@ -1449,8 +1449,8 @@ packages:
     resolution: {integrity: sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  '@qlik/oxfmt-config@0.2.7':
-    resolution: {integrity: sha512-+cfk7jwjHLNWrjEjuOx/h3UlgBDiXm9PqB2lSGuFoQgVvJkBlg0mvx858eIWFh/VRss2pFde2wegWBrJzFWoRQ==}
+  '@qlik/oxfmt-config@0.2.8':
+    resolution: {integrity: sha512-7d3lC/hOIHa/uUn4TBYB+mY4SBlvaGZSobsiSRBcGXK2CyIiDo8lat3EdwL2GT+0plojk/z1/Bmh8xH8/JXsIg==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       oxfmt: '>=0.38.0'
@@ -3943,7 +3943,7 @@ snapshots:
 
   '@pkgr/core@0.3.6': {}
 
-  '@qlik/oxfmt-config@0.2.7(oxfmt@0.80.0)':
+  '@qlik/oxfmt-config@0.2.8(oxfmt@0.80.0)':
     dependencies:
       oxfmt: 0.80.0
 
