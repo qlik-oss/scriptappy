@@ -30,7 +30,7 @@
   "devDependencies": {
     "@babel/core": "8.1.4",
     "@babel/preset-env": "8.1.4",
-    "@qlik/oxfmt-config": "0.2.7",
+    "@qlik/oxfmt-config": "0.2.8",
     "@qlik/oxlint-config": "0.8.8",
     "babel-plugin-istanbul": "8.0.0",
     "chai": "6.3.0",
