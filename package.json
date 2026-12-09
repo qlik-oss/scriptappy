@@ -28,7 +28,7 @@
     "dts": "pnpm -r dts"
   },
   "devDependencies": {
-    "@babel/core": "8.1.4",
+    "@babel/core": "8.1.5",
     "@babel/preset-env": "8.1.4",
     "@qlik/oxfmt-config": "0.2.8",
     "@qlik/oxlint-config": "0.8.9",
